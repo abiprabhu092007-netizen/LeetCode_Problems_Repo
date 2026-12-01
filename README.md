@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0128-longest-consecutive-sequence) |
+| [0202-happy-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0560-subarray-sum-equals-k) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0443-string-compression) |
 | [0881-boats-to-save-people](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0881-boats-to-save-people) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1486-xor-operation-in-an-array) |
@@ -180,4 +183,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0509-fibonacci-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
