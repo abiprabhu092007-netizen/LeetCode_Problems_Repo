@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0881-boats-to-save-people) |
+| [0896-monotonic-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0896-monotonic-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1528-shuffle-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1528-shuffle-string) |
