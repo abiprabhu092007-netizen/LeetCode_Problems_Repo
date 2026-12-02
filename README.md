@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0896-monotonic-array) |
+| [0905-sort-array-by-parity](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0905-sort-array-by-parity) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1528-shuffle-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1528-shuffle-string) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0443-string-compression) |
 | [0881-boats-to-save-people](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1768-merge-strings-alternately) |
 ## Binary Search
 |  |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0414-third-maximum-number) |
 | [0881-boats-to-save-people](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0905-sort-array-by-parity) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
 |  |
