@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0056-merge-intervals) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0016-3sum-closest) |
 | [0125-valid-palindrome](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0283-move-zeroes) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
