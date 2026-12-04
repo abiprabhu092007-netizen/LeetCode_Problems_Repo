@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1528-shuffle-string) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0771-jewels-and-stones) |
 ## Two Pointers
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0567-permutation-in-string) |
 | [0881-boats-to-save-people](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0905-sort-array-by-parity) |
 | [1768-merge-strings-alternately](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1768-merge-strings-alternately) |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0713-subarray-product-less-than-k) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
