@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [3334-find-the-maximum-factor-score-of-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3334-find-the-maximum-factor-score-of-array) |
 ## Matrix
 |  |
 | ------- |
@@ -137,10 +138,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2769-find-the-maximum-achievable-number) |
+| [3334-find-the-maximum-factor-score-of-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3334-find-the-maximum-factor-score-of-array) |
 ## Number Theory
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2413-smallest-even-multiple) |
+| [3334-find-the-maximum-factor-score-of-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3334-find-the-maximum-factor-score-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -219,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0735-asteroid-collision) |
+## Least Common Multiple
+|  |
+| ------- |
+| [3334-find-the-maximum-factor-score-of-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3334-find-the-maximum-factor-score-of-array) |
 <!---LeetCode Topics End-->
