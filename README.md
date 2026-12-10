@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1768-merge-strings-alternately) |
+| [3335-total-characters-in-string-after-transformations-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3335-total-characters-in-string-after-transformations-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0771-jewels-and-stones) |
+| [3335-total-characters-in-string-after-transformations-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3335-total-characters-in-string-after-transformations-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2652-sum-multiples](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2769-find-the-maximum-achievable-number) |
 | [3334-find-the-maximum-factor-score-of-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3334-find-the-maximum-factor-score-of-array) |
+| [3335-total-characters-in-string-after-transformations-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3335-total-characters-in-string-after-transformations-i) |
 ## Number Theory
 |  |
 | ------- |
@@ -157,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0509-fibonacci-number) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [3335-total-characters-in-string-after-transformations-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3335-total-characters-in-string-after-transformations-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -226,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3334-find-the-maximum-factor-score-of-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3334-find-the-maximum-factor-score-of-array) |
+## Counting
+|  |
+| ------- |
+| [3335-total-characters-in-string-after-transformations-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3335-total-characters-in-string-after-transformations-i) |
 <!---LeetCode Topics End-->
