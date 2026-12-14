@@ -237,4 +237,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/3335-total-characters-in-string-after-transformations-i) |
+## Tree
+|  |
+| ------- |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+## Depth-First Search
+|  |
+| ------- |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+## Binary Tree
+|  |
+| ------- |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 <!---LeetCode Topics End-->
