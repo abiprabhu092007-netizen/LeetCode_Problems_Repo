@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0196-delete-duplicate-emails](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0511-game-play-analysis-i) |
 | [0577-employee-bonus](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0577-employee-bonus) |
+| [0596-classes-with-at-least-5-students](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0596-classes-with-at-least-5-students) |
 | [1070-product-sales-analysis-iii](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1070-product-sales-analysis-iii) |
 | [1890-the-latest-login-in-2020](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/1890-the-latest-login-in-2020) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
