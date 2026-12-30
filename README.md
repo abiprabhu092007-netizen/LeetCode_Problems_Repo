@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0443-string-compression) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0290-word-pattern) |
 | [0424-longest-repeating-character-replacement](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/abiprabhu092007-netizen/LeetCode_Problems_Repo/tree/master/0560-subarray-sum-equals-k) |
